@@ -1,10 +1,10 @@
 {
-  "document_version": "2026-10-24.1",
+  "document_version": "2026-11-30.1",
   "draft": false,
   "documents": {
-    "terms.html": "cb8b7457812b7311d395bd00e378ece832ffbb85242473db98e1eee078877129",
-    "privacy.html": "d5c7516e11b18775baf0906efddc523b22dff93c0a589512f3eb6ffb5edfabbc",
-    "consent.html": "f67757d33e6d403aaad9a92e7b8eae49e1ebcbfdb904ca720063b14929de1a78",
-    "offer.html": "651215678424ea93c3d51907b91d9e26752eb15c03e7b8a3ca1ca30896eb55a6"
+    "terms.html": "d753449526fab61a5cff61e3592007df538b687e0e98da6b4d290960140a45b2",
+    "privacy.html": "40eda2cd63b0caf61875f003538211dd53ea226348f1cc7ff1d7c408dbd9669d",
+    "consent.html": "cb670604df6a995ce74ae0a676a0d4a2db80b36ccc8d19929214e634fb2873dd",
+    "offer.html": "3a4f58ca1fb770532d3dba7f4e7eee487e7151140fd8659ce0ab928716be1fe3"
   }
 }
